@@ -1,0 +1,12 @@
+{
+  "name": "spanish-learning-app",
+  "private": true,
+  "type": "module",
+  "description": "Día a día: a personal Spanish-learning web app. No dependencies.",
+  "scripts": {
+    "dev": "node tools/dev-server.mjs",
+    "test": "node --test",
+    "deploy": "npx wrangler deploy",
+    "migrate": "npx wrangler d1 migrations apply spanish-learning-app --remote"
+  }
+}

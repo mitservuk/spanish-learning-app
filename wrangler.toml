@@ -1,0 +1,35 @@
+name = "spanish-learning-app"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+
+# The app itself (HTML, CSS, JS) is served as static assets.
+# The Worker runs first only for the API, audio and the content library,
+# which all need you to be signed in.
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*", "/audio/*", "/content/*"]
+
+# Database: scenarios, scripts, sentences, progress, activity.
+# Create it with: npx wrangler d1 create spanish-learning-app
+# then paste the database_id it prints below.
+[[d1_databases]]
+binding = "DB"
+database_name = "spanish-learning-app"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+# File storage: audio files and weekly backups.
+# Create it with: npx wrangler r2 bucket create spanish-learning-app
+# The app still works without this block; audio then uses the phone's built-in
+# voice and the weekly backup is skipped.
+[[r2_buckets]]
+binding = "FILES"
+bucket_name = "spanish-learning-app"
+
+# Weekly backup: Mondays at 03:17 UTC.
+[triggers]
+crons = ["17 3 * * 1"]
+
+# Secret (not stored here). Set it with:
+#   npx wrangler secret put APP_PASSPHRASE

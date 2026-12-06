@@ -1,0 +1,71 @@
+{
+  "format": "spanish-app/v1",
+  "scripts": [
+    {
+      "id": "hairdresser-main",
+      "scenario": "hairdresser",
+      "title": "A haircut without an appointment",
+      "kind": "main",
+      "lines": [
+        { "who": "them", "es": "¡Hola, buenas! ¿Tienes cita?", "en": "Hi there! Do you have an appointment?" },
+        { "who": "me", "es": "No, no tengo cita. ¿Puedes cortarme el pelo ahora?", "en": "No, I don't have an appointment. Can you cut my hair now?" },
+        { "who": "them", "es": "Sí, claro. Siéntate aquí. ¿Cómo lo quieres?", "en": "Yes, of course. Sit here. How would you like it?" },
+        { "who": "me", "es": "Corto por los lados, arriba con tijera, con textura.", "en": "Short on the sides, scissors on top, with texture." },
+        { "who": "them", "es": "¿Con máquina en los lados?", "en": "Clippers on the sides?" },
+        { "who": "me", "es": "No, con tijera también, por favor.", "en": "No, scissors as well, please." },
+        { "who": "them", "es": "Vale. ¿Te lavo el pelo primero?", "en": "OK. Shall I wash your hair first?" },
+        { "who": "me", "es": "Sí, por favor.", "en": "Yes, please." },
+        { "who": "them", "es": "Mira, ¿qué te parece?", "en": "Have a look, what do you think?" },
+        { "who": "me", "es": "Está muy bien, gracias.", "en": "It's very good, thanks." },
+        { "who": "them", "es": "Son quince euros.", "en": "That's fifteen euros." },
+        { "who": "me", "es": "¿Puedo pagar con tarjeta?", "en": "Can I pay by card?" },
+        { "who": "them", "es": "Sí, sin problema.", "en": "Yes, no problem." },
+        { "who": "me", "es": "Gracias. ¡Hasta luego!", "en": "Thanks. See you later!" }
+      ]
+    },
+    {
+      "id": "hairdresser-wait-and-clippers",
+      "scenario": "hairdresser",
+      "title": "A wait, and questions about clippers",
+      "kind": "variant",
+      "lines": [
+        { "who": "them", "es": "¡Buenas! ¿Tienes cita?", "en": "Hello! Do you have an appointment?" },
+        { "who": "me", "es": "No, no tengo cita. ¿Puedes cortarme el pelo ahora?", "en": "No, I don't have an appointment. Can you cut my hair now?" },
+        { "who": "them", "es": "Ahora mismo no. ¿Puedes esperar veinte minutos?", "en": "Not right now. Can you wait twenty minutes?" },
+        { "who": "me", "es": "Sí, puedo esperar.", "en": "Yes, I can wait." },
+        { "who": "them", "es": "Ya está, pasa. ¿Qué te hago?", "en": "Ready, come through. What shall I do for you?" },
+        { "who": "me", "es": "Corto por los lados, arriba con tijera, con textura.", "en": "Short on the sides, scissors on top, with texture." },
+        { "who": "them", "es": "¿A qué número en los lados? ¿Al dos o al tres?", "en": "What number on the sides? A two or a three?" },
+        { "who": "me", "es": "Al tres, por favor.", "en": "A three, please." },
+        { "who": "them", "es": "¿Y por detrás, recto o natural?", "en": "And at the back, straight or natural?" },
+        { "who": "me", "es": "Natural, por favor.", "en": "Natural, please." },
+        { "who": "them", "es": "¿Te pongo un poco de cera?", "en": "Shall I put a bit of wax in?" },
+        { "who": "me", "es": "Sí, un poco.", "en": "Yes, a little." },
+        { "who": "them", "es": "Son dieciocho euros. ¿En efectivo o con tarjeta?", "en": "That's eighteen euros. Cash or card?" },
+        { "who": "me", "es": "Con tarjeta, por favor.", "en": "By card, please." }
+      ]
+    },
+    {
+      "id": "hairdresser-small-talk",
+      "scenario": "hairdresser",
+      "title": "A chatty hairdresser",
+      "kind": "variant",
+      "lines": [
+        { "who": "them", "es": "¡Hola! ¿Qué tal? ¿Tenías cita?", "en": "Hi! How are you? Did you have an appointment?" },
+        { "who": "me", "es": "Bien, gracias. No, no tengo cita.", "en": "Good, thanks. No, I don't have an appointment." },
+        { "who": "them", "es": "No pasa nada, siéntate. ¿Cómo lo quieres?", "en": "No problem, sit down. How would you like it?" },
+        { "who": "me", "es": "Corto por los lados y arriba con tijera.", "en": "Short on the sides and scissors on top." },
+        { "who": "them", "es": "¿Cuánto te corto arriba? ¿Mucho o solo las puntas?", "en": "How much shall I take off the top? A lot, or just the ends?" },
+        { "who": "me", "es": "Solo un poco, dos dedos.", "en": "Just a little, two fingers' worth." },
+        { "who": "them", "es": "¿Eres de aquí o estás de vacaciones?", "en": "Are you from here or on holiday?" },
+        { "who": "me", "es": "No soy de aquí, pero vivo en Málaga.", "en": "I'm not from here, but I live in Málaga." },
+        { "who": "them", "es": "¡Qué bien! ¿Y te gusta Málaga?", "en": "How nice! And do you like Málaga?" },
+        { "who": "me", "es": "Sí, me encanta.", "en": "Yes, I love it." },
+        { "who": "them", "es": "¿Te arreglo también las patillas?", "en": "Shall I tidy up the sideburns too?" },
+        { "who": "me", "es": "Sí, por favor.", "en": "Yes, please." },
+        { "who": "them", "es": "Pues ya está. ¿Qué te parece?", "en": "Well, that's it. What do you think?" },
+        { "who": "me", "es": "Perfecto, muchas gracias.", "en": "Perfect, thank you very much." }
+      ]
+    }
+  ]
+}

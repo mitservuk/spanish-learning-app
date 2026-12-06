@@ -1,0 +1,71 @@
+{
+  "format": "spanish-app/v1",
+  "scripts": [
+    {
+      "id": "chicken-main",
+      "scenario": "chicken-takeaway",
+      "title": "A chicken and potatoes to take away",
+      "kind": "main",
+      "lines": [
+        { "who": "them", "es": "¡Hola! ¿Qué te pongo?", "en": "Hi! What can I get you?" },
+        { "who": "me", "es": "Hola. Un pollo asado y una ración de patatas, por favor.", "en": "Hi. A roast chicken and a portion of potatoes, please." },
+        { "who": "them", "es": "¿El pollo entero o medio?", "en": "A whole chicken or half?" },
+        { "who": "me", "es": "Entero, por favor.", "en": "Whole, please." },
+        { "who": "them", "es": "¿Te lo corto?", "en": "Shall I cut it up for you?" },
+        { "who": "me", "es": "Sí, por favor.", "en": "Yes, please." },
+        { "who": "them", "es": "¿Con salsa?", "en": "With sauce?" },
+        { "who": "me", "es": "Sí, con un poco de salsa.", "en": "Yes, with a little sauce." },
+        { "who": "them", "es": "¿Algo más?", "en": "Anything else?" },
+        { "who": "me", "es": "No, nada más, gracias.", "en": "No, nothing else, thanks." },
+        { "who": "them", "es": "Son catorce euros.", "en": "That's fourteen euros." },
+        { "who": "me", "es": "¿Puedo pagar con tarjeta?", "en": "Can I pay by card?" },
+        { "who": "them", "es": "Claro. Aquí tienes.", "en": "Of course. Here you go." },
+        { "who": "me", "es": "Gracias. ¡Hasta luego!", "en": "Thanks. See you later!" }
+      ]
+    },
+    {
+      "id": "chicken-extra-questions",
+      "scenario": "chicken-takeaway",
+      "title": "Potatoes, oil and a bag",
+      "kind": "variant",
+      "lines": [
+        { "who": "them", "es": "¡Buenas! Dime.", "en": "Hello! What would you like? (literally: tell me)" },
+        { "who": "me", "es": "Un pollo asado y una ración de patatas, por favor.", "en": "A roast chicken and a portion of potatoes, please." },
+        { "who": "them", "es": "¿Las patatas fritas o asadas?", "en": "Fried potatoes or roast?" },
+        { "who": "me", "es": "Asadas, por favor.", "en": "Roast, please." },
+        { "who": "them", "es": "¿Te echo el aceite del pollo por encima de las patatas?", "en": "Shall I pour the chicken's oil over the potatoes?" },
+        { "who": "me", "es": "Sí, un poco, por favor.", "en": "Yes, a little, please." },
+        { "who": "them", "es": "¿Quieres pan o alguna bebida?", "en": "Do you want bread or a drink?" },
+        { "who": "me", "es": "No, gracias. Solo eso.", "en": "No, thanks. Just that." },
+        { "who": "them", "es": "¿Para tomar aquí o para llevar?", "en": "To eat here or to take away?" },
+        { "who": "me", "es": "Para llevar.", "en": "To take away." },
+        { "who": "them", "es": "¿Te pongo una bolsa?", "en": "Shall I give you a bag?" },
+        { "who": "me", "es": "Sí, por favor.", "en": "Yes, please." },
+        { "who": "them", "es": "Son quince con cincuenta.", "en": "That's fifteen fifty." },
+        { "who": "me", "es": "Aquí tienes. Gracias.", "en": "Here you go. Thanks." }
+      ]
+    },
+    {
+      "id": "chicken-wait",
+      "scenario": "chicken-takeaway",
+      "title": "A wait, and they are running low",
+      "kind": "variant",
+      "lines": [
+        { "who": "them", "es": "Hola, ¿qué quieres?", "en": "Hi, what would you like?" },
+        { "who": "me", "es": "Un pollo asado y una ración de patatas, por favor.", "en": "A roast chicken and a portion of potatoes, please." },
+        { "who": "them", "es": "Los pollos tardan diez minutos. ¿Te esperas?", "en": "The chickens will be ten minutes. Will you wait?" },
+        { "who": "me", "es": "Sí, espero. No pasa nada.", "en": "Yes, I'll wait. No problem." },
+        { "who": "them", "es": "¿Lo habías encargado?", "en": "Had you ordered it in advance?" },
+        { "who": "me", "es": "No, no lo he encargado.", "en": "No, I haven't ordered it." },
+        { "who": "them", "es": "Vale. De patatas solo me queda media ración. ¿Te vale?", "en": "OK. I've only got half a portion of potatoes left. Is that all right?" },
+        { "who": "me", "es": "Sí, vale.", "en": "Yes, fine." },
+        { "who": "them", "es": "¿Quieres alioli?", "en": "Do you want aioli?" },
+        { "who": "me", "es": "Sí, por favor.", "en": "Yes, please." },
+        { "who": "them", "es": "Ya está el pollo. ¿Te lo corto en cuatro?", "en": "The chicken's ready. Shall I cut it into four?" },
+        { "who": "me", "es": "Sí, gracias.", "en": "Yes, thanks." },
+        { "who": "them", "es": "Son trece euros. ¿Efectivo o tarjeta?", "en": "That's thirteen euros. Cash or card?" },
+        { "who": "me", "es": "Tarjeta, por favor.", "en": "Card, please." }
+      ]
+    }
+  ]
+}

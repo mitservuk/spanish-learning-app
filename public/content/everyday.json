@@ -1,0 +1,11 @@
+{
+  "format": "spanish-app/v1",
+  "sentences": [
+    { "es": "Perdona, no te he entendido.", "en": "Sorry, I didn't understand you." },
+    { "es": "¿Puedes repetirlo más despacio, por favor?", "en": "Can you say that again more slowly, please?" },
+    { "es": "Estoy aprendiendo español.", "en": "I'm learning Spanish." },
+    { "es": "¿Cómo se dice esto en español?", "en": "How do you say this in Spanish?" },
+    { "es": "¿Qué significa eso?", "en": "What does that mean?" },
+    { "es": "Un momento, por favor.", "en": "One moment, please." }
+  ]
+}

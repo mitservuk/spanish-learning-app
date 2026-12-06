@@ -1,0 +1,69 @@
+{
+  "format": "spanish-app/v1",
+  "scripts": [
+    {
+      "id": "neighbours-main",
+      "scenario": "neighbours",
+      "title": "Meeting a neighbour in the lift",
+      "kind": "main",
+      "lines": [
+        { "who": "them", "es": "¡Hola, buenos días!", "en": "Hello, good morning!" },
+        { "who": "me", "es": "¡Buenos días! ¿Qué tal?", "en": "Good morning! How are you?" },
+        { "who": "them", "es": "Bien, bien. ¿Eres nuevo en el edificio?", "en": "Fine, fine. Are you new in the building?" },
+        { "who": "me", "es": "Sí, somos nuevos. Me llamo Mike.", "en": "Yes, we're new. My name's Mike." },
+        { "who": "them", "es": "Encantada. Yo soy Carmen, del tercero.", "en": "Nice to meet you. I'm Carmen, from the third floor." },
+        { "who": "me", "es": "Encantado.", "en": "Nice to meet you." },
+        { "who": "them", "es": "¿A qué piso vas?", "en": "Which floor are you going to?" },
+        { "who": "me", "es": "Al quinto, por favor.", "en": "To the fifth, please." },
+        { "who": "them", "es": "¿Y qué tal? ¿Os gusta el barrio?", "en": "And how's it going? Do you all like the neighbourhood?" },
+        { "who": "me", "es": "Sí, nos gusta mucho.", "en": "Yes, we like it a lot." },
+        { "who": "them", "es": "Me alegro. Si necesitáis algo, aquí estamos.", "en": "I'm glad. If you need anything, we're here." },
+        { "who": "me", "es": "Muchas gracias. Muy amable.", "en": "Thank you very much. That's very kind." },
+        { "who": "them", "es": "¡Hasta luego!", "en": "See you later!" },
+        { "who": "me", "es": "¡Hasta luego! Que tengas un buen día.", "en": "See you later! Have a good day." }
+      ]
+    },
+    {
+      "id": "neighbours-pool",
+      "scenario": "neighbours",
+      "title": "Chatting by the pool",
+      "kind": "variant",
+      "lines": [
+        { "who": "them", "es": "¡Buenas tardes! ¡Qué calor hace hoy!", "en": "Good afternoon! It's so hot today!" },
+        { "who": "me", "es": "¡Buenas tardes! Sí, hace mucho calor.", "en": "Good afternoon! Yes, it's very hot." },
+        { "who": "them", "es": "¿Está buena el agua?", "en": "Is the water nice?" },
+        { "who": "me", "es": "Sí, está muy buena.", "en": "Yes, it's lovely." },
+        { "who": "them", "es": "¿Sois los nuevos del quinto?", "en": "Are you the new people on the fifth floor?" },
+        { "who": "me", "es": "Sí, somos nosotros. Me llamo Mike.", "en": "Yes, that's us. My name's Mike." },
+        { "who": "them", "es": "¿De dónde sois?", "en": "Where are you from?" },
+        { "who": "me", "es": "Yo soy del Reino Unido, pero ahora vivimos aquí.", "en": "I'm from the UK, but we live here now." },
+        { "who": "them", "es": "¡Anda! Pues hablas muy bien español.", "en": "Really! Well, you speak Spanish very well." },
+        { "who": "me", "es": "Gracias. Estoy aprendiendo, poco a poco.", "en": "Thanks. I'm learning, little by little." },
+        { "who": "them", "es": "¿Tenéis niños?", "en": "Do you have children?" },
+        { "who": "me", "es": "Sí, tenemos dos.", "en": "Yes, we have two." },
+        { "who": "them", "es": "Qué bien. Pues nos vemos por aquí.", "en": "How nice. Well, see you around." },
+        { "who": "me", "es": "Claro. ¡Hasta luego!", "en": "Of course. See you later!" }
+      ]
+    },
+    {
+      "id": "neighbours-question",
+      "scenario": "neighbours",
+      "title": "A question you don't catch first time",
+      "kind": "variant",
+      "lines": [
+        { "who": "them", "es": "Perdona, ¿tú eres el vecino nuevo?", "en": "Excuse me, are you the new neighbour?" },
+        { "who": "me", "es": "Sí, soy yo. Me llamo Mike.", "en": "Yes, that's me. My name's Mike." },
+        { "who": "them", "es": "Oye, ¿sabes si mañana cortan el agua?", "en": "Listen, do you know if they're cutting the water off tomorrow?" },
+        { "who": "me", "es": "Perdona, no te he entendido. ¿Puedes repetirlo más despacio?", "en": "Sorry, I didn't understand you. Can you say that again more slowly?" },
+        { "who": "them", "es": "Que si mañana cortan el agua. Hay un aviso en el portal.", "en": "Whether they're cutting the water off tomorrow. There's a notice in the entrance." },
+        { "who": "me", "es": "Ah, no lo sé. No he visto el aviso.", "en": "Ah, I don't know. I haven't seen the notice." },
+        { "who": "them", "es": "Creo que es de nueve a doce.", "en": "I think it's from nine to twelve." },
+        { "who": "me", "es": "Vale, gracias por avisar.", "en": "OK, thanks for letting me know." },
+        { "who": "them", "es": "De nada. Por cierto, ¿el coche gris es tuyo?", "en": "You're welcome. By the way, is the grey car yours?" },
+        { "who": "me", "es": "No, no es mío.", "en": "No, it's not mine." },
+        { "who": "them", "es": "Ah, vale. Es que está mal aparcado.", "en": "Ah, OK. It's just that it's badly parked." },
+        { "who": "me", "es": "Ah, vale. ¡Hasta luego!", "en": "Ah, OK. See you later!" }
+      ]
+    }
+  ]
+}

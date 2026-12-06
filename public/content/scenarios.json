@@ -1,0 +1,15 @@
+{
+  "format": "spanish-app/v1",
+  "scenarios": [
+    { "id": "neighbours", "title": "Neighbours", "title_es": "Los vecinos", "summary": "Small talk in the lift or by the pool.", "position": 10 },
+    { "id": "chicken-takeaway", "title": "Chicken takeaway", "title_es": "El asador de pollos", "summary": "Ordering chicken and potatoes, and the questions that follow.", "position": 20 },
+    { "id": "supermarket", "title": "Supermarket", "title_es": "El supermercado", "summary": "Finding things, the counters and the till.", "position": 30 },
+    { "id": "hairdresser", "title": "Hairdresser", "title_es": "La peluquería", "summary": "Asking for the cut you want.", "position": 40 },
+    { "id": "school-gate", "title": "School gate", "title_es": "El colegio", "summary": "Teachers and other parents.", "position": 50 },
+    { "id": "around-the-flat", "title": "Around the flat", "title_es": "En casa", "summary": "The security guard, deliveries and repairs.", "position": 60 },
+    { "id": "health", "title": "Pharmacy, doctor and dentist", "title_es": "La salud", "summary": "Explaining what is wrong and understanding the answer.", "position": 70 },
+    { "id": "getting-around", "title": "Getting around", "title_es": "Por la ciudad", "summary": "Taxis, buses and directions.", "position": 80 },
+    { "id": "shops-and-services", "title": "Shops and services", "title_es": "Tiendas y gestiones", "summary": "The phone shop, the bank and the post office.", "position": 90 },
+    { "id": "bar-and-restaurant", "title": "Bar and restaurant", "title_es": "Bares y restaurantes", "summary": "Ordering, asking and paying.", "position": 100 }
+  ]
+}
