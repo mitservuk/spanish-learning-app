@@ -11,21 +11,23 @@ binding = "ASSETS"
 run_worker_first = ["/api/*", "/audio/*", "/content/*"]
 
 # Database: scenarios, scripts, sentences, progress, activity.
-# Create it with: npx wrangler d1 create spanish-learning-app
-# then paste the database_id it prints below.
+# Created 8 December 2026, in Western Europe.
 [[d1_databases]]
 binding = "DB"
 database_name = "spanish-learning-app"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "6aa6038f-b66c-4d6b-aaaf-92ecc6e6991b"
 migrations_dir = "migrations"
 
 # File storage: audio files and weekly backups.
-# Create it with: npx wrangler r2 bucket create spanish-learning-app
-# The app still works without this block; audio then uses the phone's built-in
-# voice and the weekly backup is skipped.
-[[r2_buckets]]
-binding = "FILES"
-bucket_name = "spanish-learning-app"
+# Switched off for now, because R2 is not enabled on the Cloudflare account.
+# The app works without it: audio uses the phone's built-in voice and the
+# weekly backup is skipped. To switch it on later:
+#   1. Enable R2 in the Cloudflare dashboard.
+#   2. Create a bucket called spanish-learning-app.
+#   3. Remove the "# " from the three lines below, and deploy.
+# [[r2_buckets]]
+# binding = "FILES"
+# bucket_name = "spanish-learning-app"
 
 # Weekly backup: Mondays at 03:17 UTC.
 [triggers]
